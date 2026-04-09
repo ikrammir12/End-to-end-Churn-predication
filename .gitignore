@@ -3,7 +3,7 @@
 venv/
 env/
 
-# OS cruft
+
 .DS_Store
 
 # Python cache
